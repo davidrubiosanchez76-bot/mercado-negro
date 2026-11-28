@@ -109,5 +109,51 @@
     "resumen": "Jake Stone llega a Nueva York para abrirse camino en las finanzas, pero queda atrapado entre la mafia, el FBI y sus propias lealtades.",
     "orden": 2,
     "cursivas": []
+  },
+  {
+    "id": "el-divan-vacio",
+    "titulo": "El diván vacío",
+    "autor": "Darío Valsera",
+    "anio": 2026,
+    "editorial": "Autopublicación",
+    "genero": "Suspense psicológico",
+    "subgeneros": [],
+    "portada": "assets/el-divan-vacio.jpg",
+    "foto": null,
+    "sinopsis": "En Sevilla, la terapeuta Elena escucha a un paciente anunciar que una mujer morirá el jueves. Daniel no le dice quién es, pero conoce secretos que ella nunca ha contado. Lo que comienza como una sesión de terapia se convierte en una amenaza que enfrenta a Elena a una decisión imposible: cuánto puede callar cuando una vida podría estar en juego.",
+    "compras": [
+      {
+        "texto": "Amazon · Kindle",
+        "url": "https://www.amazon.es/dp/B0HSK9R56M"
+      },
+      {
+        "texto": "Amazon · Tapa blanda",
+        "url": "https://www.amazon.es/dp/B0HSKH63FH"
+      }
+    ],
+    "redes": [
+      {
+        "texto": "Instagram",
+        "url": "https://www.instagram.com/dariovalsera.libros/"
+      }
+    ],
+    "interrogatorio": [
+      "Darío Valsera, el nombre con el que firmo El diván vacío. Si tengo que presentarme a través de esta novela, diría que mi territorio está en lo que los personajes callan: los secretos, las contradicciones y las decisiones que cuesta justificar incluso ante uno mismo. Esta vez, la escena del delito es una consulta de terapia en Sevilla.",
+      "El móvil de la historia es una pregunta incómoda: ¿qué debe hacer una terapeuta cuando un paciente anuncia una muerte y, además, conoce sus propios secretos? Ese cruce entre responsabilidad y miedo sostiene la novela. Elena tiene que decidir qué hacer con lo que escucha mientras intenta proteger lo que ella misma oculta.",
+      "Más que señalar nombres concretos, situaría esta novela cerca del suspense psicológico y de esas historias en las que una conversación puede resultar más amenazante que una persecución. El diálogo, la información que se dosifica y la duda sobre las intenciones de quien tenemos delante son sus principales cómplices.",
+      "Una amenaza que entra en un lugar destinado a escuchar y ayudar. Elena es terapeuta; Daniel, su paciente. Pero él llega con información que altera esa relación y la enfrenta a un dilema que también alcanza al lector: cuánto puede callar cuando una vida podría estar en juego. La tensión nace tanto de lo que podría suceder como de lo que ambos esconden.",
+      "A quien busque sobre todo acción constante, una investigación policial clásica o personajes fáciles de dividir entre buenos y malos. Aquí pesan las conversaciones, los secretos y las dudas morales. Si prefieres cerrar el libro sin llevarte ninguna pregunta incómoda, quizá esta consulta no sea la tuya."
+    ],
+    "muestra": {
+      "titulo": "Inicio de la novela",
+      "texto": "Daniel no dejó el abrigo en el perchero.\n\nEn las dos sesiones anteriores lo había colgado antes de sentarse. Esta vez lo dobló sobre las rodillas, con el forro hacia dentro. Elena esperó a que acomodara las mangas.\n\nHabía elegido el sillón junto a la ventana. El diván quedaba al otro lado de la mesa baja, con un cojín que nadie había movido aquella mañana. Elena lo utilizaba poco. Algunos pacientes se sentaban allí la primera vez, buscando una posición que reconocían del cine, y después cambiaban al sillón.\n\nDaniel había escogido el mismo sitio desde el principio. Desde allí veía la puerta del despacho sin tener que girarse.\n\n—¿Quiere un poco de agua?\n\n—No, gracias.\n\nElena había cambiado el vaso antes de recibirlo. La jarra, los pañuelos, el reloj orientado de manera que pudiera consultarlo sin bajar la cabeza: conocía la disposición de cada cosa. Le ayudaba a prestar atención a lo que no podía preparar.\n\nAquella tarde Elena había llegado con unos minutos de retraso y apenas había tenido tiempo de releer sus notas. En la última página había escrito una pregunta para retomarla: «¿Qué ocurre si se equivoca?».\n\n—¿Cómo ha ido la semana?\n\n—Bien. He dormido.\n\nElena",
+      "palabras": 200
+    },
+    "estado": "publicado",
+    "resumen": "Una terapeuta escucha a su paciente anunciar que una mujer morirá el jueves. Él conoce secretos que ella nunca ha contado.",
+    "orden": 3,
+    "cursivas": [
+      "El diván vacío"
+    ]
   }
 ]
