@@ -1,25 +1,17 @@
 # EL MERCADO NEGRO | Literatura de contrabando
 
-Fuente de datos de BALAS Y ESTRELLAS. Diseño aprobado: versión 10, con la entradilla definitiva.
+Catálogo de BALAS Y ESTRELLAS. Blogger conserva el diseño aprobado (v10, entradilla definitiva), navegación y filtros. No se requiere GitHub Pages ni GitHub Actions.
 
-## Puesta en marcha
+## Fuente única de datos
 
-1. Subir a la raíz de la rama main los archivos build.cjs, estilos.css, novelas.json, plantillas.json, mercado.js y la carpeta assets/ (sin carpeta contenedora). El workflow .github/workflows/pages.yml ya está instalado.
-2. En Settings > Pages, seleccionar GitHub Actions como Source.
-3. En Actions > Publicar El Mercado Negro, ejecutar Run workflow (main) si no se ha desplegado automáticamente tras la subida.
-4. Verificar https://davidrubiosanchez76-bot.github.io/mercado-negro/ y las fichas individuales antes de publicar Blogger.
-5. Pegar el HTML de conexión en la vista HTML de Blogger.
+- `novelas.json`: array de registros. Mantener los identificadores permanentes, los campos del esquema actual y los textos íntegros autorizados.
+- La página consulta `https://raw.githubusercontent.com/davidrubiosanchez76-bot/mercado-negro/main/novelas.json`, con jsDelivr como respaldo.
+- Se muestran los registros con `estado: publicado`, orden descendente por `orden`. Las fichas se enlazan mediante el fragmento `#novela-ID` de la página de Blogger.
+- Las dos portadas iniciales y la foto de Brian se conservan en el HTML de Blogger con sus claves de imagen originales. Para nuevas novelas, usar una URL HTTPS de imagen autorizada en `portada` y, opcionalmente, `foto`; también se admiten imágenes almacenadas en el repositorio bajo `assets/` o datos base64 de imagen (JPEG/PNG/WebP/GIF). No es necesario modificar el HTML para las nuevas incorporaciones.
+- No reutilizar fuera de su alcance las imágenes o textos autorizados. La difusión con metadatos sociales específicos por novela queda aplazada.
 
-## Mantenimiento
+## Altas
 
-novelas.json es la única fuente editorial. Mantener el esquema existente. El campo estado: publicado indica qué se muestra; orden creciente (más reciente primero). Asignar un id permanente sin acentos ni espacios. Conservar cinco respuestas completas, el fragmento autorizado, los enlaces y los permisos de difusión. Las imágenes usan rutas assets/.... Los campos opcionales siguen el esquema de los registros existentes. Actualizar datos e imágenes juntos. No editar los archivos generados.
+Comprobar duplicados y autorización. Incorporar el registro completo, cinco respuestas, muestra de lectura, sinopsis, datos bibliográficos, enlaces y género/subgéneros. Mantener los registros previos. Revisar el catálogo y la ficha tras actualizar.
 
-El comando node build.cjs valida y genera dist/. GitHub Actions publica las páginas y sus metadatos estáticos Open Graph y Twitter Cards. Blogger obtiene los contenidos de GitHub, con jsDelivr como respaldo.
-
-## Enlaces previstos tras el despliegue
-
-- Catálogo: https://davidrubiosanchez76-bot.github.io/mercado-negro/
-- Los Invisibles: https://davidrubiosanchez76-bot.github.io/mercado-negro/novelas/los-invisibles/
-- Piedra Antillus: https://davidrubiosanchez76-bot.github.io/mercado-negro/novelas/piedra-antillus/
-
-La integración con la Home queda fuera de esta fase.
+La integración con la Home se realizará aparte.
