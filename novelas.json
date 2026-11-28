@@ -1,0 +1,113 @@
+[
+  {
+    "id": "los-invisibles",
+    "titulo": "Los Invisibles",
+    "autor": "Brian Gastón Flores",
+    "firma": "Brian Flores",
+    "pais": "Argentina",
+    "anio": 2025,
+    "editorial": "Edición independiente, a través de Autores Editores",
+    "genero": "Misterio psicológico",
+    "subgeneros": [
+      "Ficción especulativa"
+    ],
+    "portada": "assets/los-invisibles.jpg",
+    "foto": "assets/brian-flores.jpg",
+    "isbn_impreso": "978-631-00-9656-8",
+    "isbn_digital": "978-631-00-9202-7",
+    "sinopsis": "Un hombre atraviesa la vida de otros sin dejar una huella estable en la memoria. Quienes lo encuentran pueden hablar con él, tocarlo o recibir su ayuda, pero luego los recuerdos se desordenan, se vuelven fragmentarios o desaparecen.\n\nA partir de una investigación policial, un libro heredado y una serie de relatos que parecen conectarse entre sí, Los Invisibles explora el límite entre existir y ser recordado. La novela propone un recorrido íntimo y simbólico por la identidad, el olvido y la responsabilidad de narrar a quienes el mundo no logra retener.",
+    "compras": [
+      {
+        "texto": "Edición digital",
+        "url": "https://books2read.com/b/losinvisibles"
+      },
+      {
+        "texto": "Edición impresa",
+        "url": "https://www.autoreseditores.com/libro/30594/"
+      }
+    ],
+    "redes": [
+      {
+        "texto": "Web del autor",
+        "url": "https://brianflores.com.ar"
+      },
+      {
+        "texto": "Instagram",
+        "url": "https://www.instagram.com/briandejavu07/"
+      }
+    ],
+    "interrogatorio": [
+      "Mi nombre es Brian Gastón Flores. Nací en Buenos Aires en 1972. Soy técnico electromecánico, músico, compositor y, desde hace algunos años, escritor. Evidentemente, tengo un problema para quedarme quieto.\n\nDurante muchos años conté historias a través de canciones, como integrante y fundador de DejavuUrbe. Ahora lo hago también a través de la literatura. Los Invisibles es mi primera novela publicada.\n\nEn cuanto a mi culpabilidad, confieso que tengo cierta tendencia a cuestionar aquellas cosas que damos por sentadas.",
+      "Todo comenzó con una situación bastante absurda. Tres personas diferentes me llamaron Christian en lugar de Brian. Eso me llevó a preguntarme por qué a veces nos cuesta tanto recordar el nombre de alguien, incluso cuando conocemos a esa persona.\n\nY apareció esa peligrosa pregunta que suele meternos en problemas a quienes escribimos historias: ¿qué pasaría si…?\n\n¿Qué pasaría si existiera una persona a la que nadie pudiera recordar? En principio, sus acciones parecerían no tener consecuencias para él. Sería invisible. Hasta podría robar un banco. Pero ¿y después? ¿Qué pasaría?\n\n¿Cómo habría sido su infancia? ¿Cómo establecería vínculos afectivos? ¿Cómo podría dejar una huella en el mundo?\n\nEn realidad, la novela trata sobre la memoria, la identidad y, fundamentalmente, la trascendencia. El hombre al que nadie puede recordar es la manera que encontré de tratar esos temas sin aburrir al lector con un tratado de filosofía. Para eso están los filósofos.",
+      "Isaac Asimov, Julio Verne y Arthur C. Clarke. Los clásicos de la ciencia ficción, pero, sobre todo, aquellos autores que le dieron a la ciencia un lugar fundamental dentro de la ficción.\n\nYo quería escribir ciencia ficción, pero no pude. Terminé escribiendo Los Invisibles.\n\nTengo una especial debilidad por aquellas historias que parten de una premisa extraordinaria y desarrollan sus consecuencias siguiendo una lógica.\n\nEn el cine, películas como Blade Runner, Contacto o El efecto mariposa son buenos ejemplos de ese tipo de historias.\n\nTambién disfruto de aquellas narraciones que, al llegar al final, nos obligan a reconsiderar todo lo que creíamos haber entendido. El sexto sentido es un magnífico ejemplo.\n\nEn definitiva, me gustan los autores que consiguen que uno siga pensando en la historia mucho después de haberla terminado.",
+      "Siempre digo que no soy un escritor de método, sino un escritor de consecuencias. Modifico algo de la realidad y comienzo a preguntarme qué sucedería a partir de ese cambio.\n\nPero, por más extraordinaria que sea la premisa, todo debe responder a una lógica. Las cosas no pueden suceder simplemente porque al autor le conviene que sucedan.\n\nLos Invisibles comienza a desplegar su misterio con una investigación policial en la que los testigos no consiguen ponerse de acuerdo sobre la descripción de un sospechoso. De hecho, ninguno miente.\n\nLa novela está construida mediante historias que, en principio, podrían parecer independientes, pero que el lector irá relacionando a medida que avance.\n\nMe gusta dejar ciertos espacios para que el lector participe en la construcción de la historia. Creo que un mismo libro contiene tantas historias como lectores tenga, porque cada uno aporta sus propias experiencias, sus recuerdos y su manera de interpretar lo que está leyendo.",
+      "A quien tenga la mala costumbre de leer primero la última página de un libro.\n\nFuera de bromas, quizás no sea la novela más adecuada para quien busca exclusivamente una historia policial convencional, en la que todo se resuelve al descubrir quién cometió el delito.\n\nAquí, descubrir quién es el sospechoso puede ser el menor de los problemas. El verdadero problema es recordarlo.\n\nTampoco se la recomendaría a quien busca una novela rápida y pasajera, a quien sigue esa moda de la lectura veloz, donde parece importar más la cantidad de libros que uno lee que aquello que los libros dejan en uno.\n\nY, sobre todo, a quien espera encontrar una resolución para todas sus preguntas.\n\nMi pretensión es dejarle al lector una buena historia y un par de preguntas que solo él pueda responder."
+    ],
+    "muestra": {
+      "titulo": "Capítulo 2 · La Comisaría",
+      "fuente": "https://brianflores.com.ar/blog/categoria/primeras-paginas/articulo/2-la-comisaria",
+      "texto": "En una tarde de verano, cuando el sol aún se aferraba al cielo y el calor se colaba por las rendijas de las persianas polvorientas, la calma de la comisaría se quebró con un sobresalto.\n\nUn robo a un banco a plena luz del día, ejecutado con una audacia que desafiaba toda lógica, había dejado a los agentes atónitos, como si el ladrón hubiera burlado no solo las alarmas, sino las reglas mismas de la realidad.\n\nEl aire dentro del edificio estaba cargado de un olor acre a café quemado, que rezumaba de una cafetera olvidada, mezclado con el aroma rancio de carpetas apiladas y un leve rastro de limpiador que no lograba disimular el desgaste de las paredes. El ventilador zumbaba débilmente en una esquina, agitando el polvo en remolinos lentos, mientras el suelo crujía bajo el peso de pasos agotados.\n\nEl subinspector Julián López, un hombre de 55 años con el cabello gris peinado hacia atrás y ojos castaños que parecían perforar la penumbra, estaba frente a un testigo clave. Esos ojos, hundidos bajo cejas pobladas, reflejaban un cansancio tallado por años de servicio; su rostro, surcado de arrugas, era un testimonio de noches en vela y casos",
+      "palabras": 200
+    },
+    "estado": "publicado",
+    "resumen": "Un hombre atraviesa la vida de otros sin dejar una huella estable en la memoria.",
+    "orden": 1,
+    "cursivas": [
+      "Los Invisibles",
+      "Blade Runner",
+      "Contacto",
+      "El efecto mariposa",
+      "El sexto sentido"
+    ]
+  },
+  {
+    "id": "piedra-antillus",
+    "titulo": "Piedra Antillus",
+    "titulo_original": "Antillus Stone",
+    "autor": "Eric Jones",
+    "pais": "Estados Unidos",
+    "anio": 2025,
+    "editorial": "County Road 12 · Edición independiente en castellano",
+    "genero": "Novela negra",
+    "subgeneros": [
+      "Crimen organizado",
+      "Suspense"
+    ],
+    "serie": "Jake Stone, 1",
+    "portada": "assets/piedra-antillus.jpg",
+    "foto": null,
+    "sinopsis": "Jake Stone llega a Nueva York para abrirse camino en el mundo de las finanzas. Entonces Isabella Franco entra en su vida, y lo que empieza entre ellos lo acerca a Vincent Capoli y a su familia criminal. Tanto la mafia como el FBI quieren a Jake de su lado. Él sabe leer las intenciones de los demás, pero tarda en reconocer hasta dónde ha llegado para proteger a Isabella y a quienes quiere. A medida que aumenta la presión, tendrá que decidir qué le exige la lealtad y qué límites todavía se niega a cruzar.",
+    "compras": [
+      {
+        "texto": "Amazon · Tapa dura",
+        "url": "https://www.amazon.es/dp/B0DZCX7BWK"
+      },
+      {
+        "texto": "Librería County Road 12",
+        "url": "https://ericjonesbooks.com/an/antillus-stone-spanish/"
+      }
+    ],
+    "redes": [
+      {
+        "texto": "Web del autor",
+        "url": "https://ericjonesauthor.com/"
+      }
+    ],
+    "interrogatorio": [
+      "Soy Eric Jones. Crecí en el sur rural de Estados Unidos, en Florida. Mis abuelos me enseñaron a trabajar duro y a tratar a las personas con dignidad. No me propuse ser escritor. Llegué a la escritura por el gusto de contar historias y por la posibilidad de que lo que uno escribe le sirva a alguien más. Hoy escribo tanto novela criminal como libros de reflexión.",
+      "Quería explorar lo que entendemos por familia y lo fácil que resulta justificar algo que en otras circunstancias condenaríamos. Jake cree que sabe dónde está su límite. A mí me interesaba ponerlo en una situación en la que mantenerlo le costara algo, especialmente si la persona que podía pagar ese precio era alguien a quien quería.",
+      "Me han influido las historias clásicas de la mafia, sobre todo las que se toman a la familia tan en serio como al crimen. Me interesa ese contraste: alguien puede ser sincero cuando promete proteger a los suyos y, al mismo tiempo, usar esa promesa para justificar lo que les hace a los demás. Esa contradicción me dio más que cualquier escena de acción.",
+      "Jake llega a Manhattan para trabajar en finanzas. Está acostumbrado a calcular riesgos, pero no sabe calcular el efecto de sus decisiones sobre la gente que quiere. Me interesaba seguir a alguien que aprende a leer una sala antes de aprender a leerse a sí mismo. Ahí encuentro la tensión de la novela, incluso cuando nadie ha sacado un arma.",
+      "A quien quiera saber desde la primera página quién tiene razón y quién merece perder. Jake tampoco lo tiene claro. Y cuando cree tenerlo claro, suele ser el momento en que más conviene desconfiar de él."
+    ],
+    "muestra": {
+      "titulo": "Capítulo 1",
+      "texto": "Mientras estaba allí, mirando los imponentes rascacielos que flanqueaban las calles de la ciudad de Nueva York, su mente vagaba hacia el profundo abismo de la incertidumbre. Jake Stone acababa de terminar cinco años intensos en la Universidad de Redlands en California, sumergiéndose profundamente en el mundo de las finanzas y saliendo con un MBA como prueba de ello. Pero sus próximos pasos no estaban exactamente definidos en blanco y negro después de la graduación. Así que decidió dar un gran salto y mudarse a la ciudad de Nueva York.\n\nIba a vivir con su tía en una ciudad tan intimidante como emocionante. Nueva York era un lugar completamente nuevo para Jake, un lugar repleto de oportunidades con las que solo había soñado mientras estudiaba en California. Para él, era como entrar en un mundo en el que todo su conocimiento financiero, adquirido con tanto esfuerzo, podía realmente entrar en juego.\n\nCuando Jake Stone bajó del tren en la estación de metro, arrastrando sus maletas, se sorprendió de inmediato por el ritmo incesante con el que la gente se movía allí. La estación de metro era un hervidero de actividad; la gente pasaba a toda prisa sin mirar dos veces,",
+      "palabras": 200
+    },
+    "estado": "publicado",
+    "resumen": "Jake Stone llega a Nueva York para abrirse camino en las finanzas, pero queda atrapado entre la mafia, el FBI y sus propias lealtades.",
+    "orden": 2,
+    "cursivas": []
+  }
+]
