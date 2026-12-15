@@ -155,5 +155,104 @@
     "cursivas": [
       "El diván vacío"
     ]
+  },
+  {
+    "id": "escuadron-sombra",
+    "titulo": "Escuadrón Sombra",
+    "autor": "Angelo Gordillo",
+    "pais": "Chile",
+    "anio": 2026,
+    "editorial": "Autoedición",
+    "genero": "Novela negra y criminal",
+    "subgeneros": [
+      "Thriller de espionaje"
+    ],
+    "portada": "assets/escuadron-sombra.jpg",
+    "foto": "assets/angelo-gordillo.jpg",
+    "sinopsis": "Una traición dentro del Estado. Una red de espionaje. Un grupo de personas que nunca debieron encontrarse.\n\nSantiago de Chile. Mientras el país vive una aparente normalidad, una serie de hechos en apariencia aislados comienza a revelar una operación clandestina que se extiende mucho más allá de sus fronteras, conectando a personas, instituciones e intereses en una trama de poder y traición.\n\nUn estudiante extranjero, un militar retirado y una diplomática quedan atrapados en una historia que los llevará por caminos inesperados, mientras una amenaza cada vez más difícil de identificar toma forma a su alrededor. A medida que los acontecimientos avanzan, sus decisiones, vínculos y transformaciones personales irán alterando el rumbo de una historia que ninguno de ellos parece estar en condiciones de controlar por completo.\n\nEscuadrón Sombra es un thriller de espionaje contemporáneo en el que las conspiraciones, las relaciones personales y los conflictos de poder se entrelazan hasta hacer imposible saber quién mueve realmente los hilos.\n\nPorque algunas operaciones comienzan mucho antes de que alguien descubra que está participando en ellas.",
+    "compras": [
+      {
+        "texto": "Amazon Kindle",
+        "url": "https://a.co/d/05Aujvti"
+      }
+    ],
+    "redes": [
+      {
+        "texto": "Web del autor",
+        "url": "https://www.portento.lat/"
+      },
+      {
+        "texto": "Instagram",
+        "url": "https://www.instagram.com/angelogordillo/"
+      }
+    ],
+    "interrogatorio": [
+      "Nací en Santiago de Chile en 1977 y vivo en Ciudad de México. Soy ingeniero comercial de la Universidad Católica de Chile, con un MBA de la Universidad Adolfo Ibáñez, y he pasado buena parte de mi carrera dirigiendo empresas entre Chile, México y el resto de Latinoamérica. También soy esgrimista: fundé el Santiago Fencing Club en 2003 y sigo tomando la espada cada vez que puedo. Escuadrón Sombra es mi primera novela.",
+      "Quería contar una historia de espionaje que ocurriera en nuestra región, con Santiago y el Cono Sur como escenario principal y no como decorado exótico. Algunos elementos vienen de mi propia vida: los trayectos en bicicleta a la universidad y los torneos de esgrima ocurrieron de forma bastante parecida, con algunas licencias para subir la tensión. Y el final no estaba planeado: a medida que escribía, fueron los propios personajes quienes, con sus decisiones, marcaron el rumbo de la historia.",
+      "Ian Fleming, Tom Clancy y John le Carré. Y aunque no escribe de espías, abro el libro con una cita de Karl Ove Knausgård, porque su idea de que no hay satisfacción mayor que crear algo perdurable de la nada me acompañó durante toda la escritura.",
+      "Un espía que no es superhéroe: Felipe Correa es un capitán retirado y esgrimista, metódico, con dudas morales y con los años empezando a pesarle. Una trama que se mueve por Santiago, Iquique, Buenos Aires, Punta del Este, Mendoza y Río de Janeiro, además de Londres, Tokio y Montreal, con el estallido social chileno de 2019 de fondo. Y una historia en tres partes que acompaña a sus personajes durante años, desde una filtración en el Ministerio de Defensa hasta una secta que persigue la inmortalidad.",
+      "A quien busque artefactos imposibles y héroes invencibles. Tampoco a quien prefiera que la política se quede fuera de la ficción: en Escuadrón Sombra el contexto chileno y latinoamericano es parte de la trama."
+    ],
+    "muestra": {
+      "titulo": "Prólogo",
+      "texto": "La monumental bandera frente al Ministerio de Defensa en la calle de Zenteno y Alameda ondeaba tímidamente ante el suave viento de la tranquila noche entre semana de la capital de Chile. El edificio, de estilo francés moderno —sobrio y funcional ante todo, como corresponde a una institución pública—, parecía dormir plácidamente con sus luces apagadas y sin rastros de movimiento en su interior, exceptuando uno o dos despachos que aún permanecían con actividad, lo que era habitual en su operación cotidiana.\n\nLo que nadie sospechaba era que, en uno de esos pocos despachos, alguien estaba tomando fotos de documentos clasificados: planes de compra de armamentos, contingencias militares y protocolos de acción en caso de guerra. La superioridad militar del país en el cono sur había generado, lamentablemente, un elevado grado de complacencia en sus propios mecanismos de seguridad interna. Tanto la cadena de mando militar como la civil dormían tranquilamente, sin siquiera albergar la más mínima sospecha de que estaban siendo infiltrados por un miembro de sus filas, en alianza con alguno de sus países vecinos.\n\nAfortunadamente para ellos, una serie de sucesos casi fortuitos entre los servicios de inteligencia nacionales y algunos inesperados actores civiles pronto se pondría en marcha para desenmascarar la extensa red de operadores involucrados en la traición oculta que se estaba desarrollando bajo sus propias narices."
+    },
+    "estado": "publicado",
+    "resumen": "Una filtración militar en Santiago de Chile cruza los destinos de un estudiante, un militar retirado y una diplomática.",
+    "orden": 4,
+    "cursivas": [
+      "Escuadrón Sombra"
+    ],
+    "isbn": "978-956-03-0989-1"
+  },
+  {
+    "id": "la-conjura-de-las-sombras",
+    "titulo": "La conjura de las sombras",
+    "autor": "Roberto Aguiari",
+    "pais": "España",
+    "anio": 2025,
+    "editorial": "Europa Ediciones",
+    "genero": "Novela negra",
+    "subgeneros": [
+      "Thriller psicológico",
+      "Suspense conspirativo"
+    ],
+    "portada": "assets/la-conjura-de-las-sombras.jpg",
+    "foto": "assets/roberto-aguiari.jpg",
+    "sinopsis": "En una ciudad donde la oscuridad parece haberse instalado en cada rincón, una serie de desapariciones y brutales asesinatos desconcierta a las autoridades. La policía, sumida en la corrupción y la desesperación, se ve desbordada por un caso que parece ir más allá de lo racional. Las víctimas no parecen tener nada en común, pero todas comparten un inquietante vínculo con alguien que sabe manipular a las sombras y a las personas que habitan en ellas.\n\nUn investigador, atrapado entre su lealtad a la ley y sus propios demonios, se enfrenta a un enemigo que siempre parece estar un paso adelante. Mientras la investigación avanza, la presión dentro del cuerpo policial lo obliga a arriesgar más de lo que está dispuesto a perder.\n\nUn ex fiscal marcado por cicatrices emocionales se encuentra atrapado en una espiral de violencia y misterio, donde las líneas entre víctima y verdugo se difuminan. A medida que la investigación avanza, cada pista lo acerca a una revelación aterradora: el enemigo que acecha en las sombras sabe mucho más de su vida personal de lo que debería, y su sed de venganza parece ser implacable.\n\nEn un juego mortal de mentiras, traiciones y secretos enterrados, el protagonista descubrirá que la línea entre la justicia y la venganza es más fina de lo que jamás imaginó.\n\nEl desenlace, en el que se entrelazan revelaciones perturbadoras, cambia para siempre la percepción de la realidad, con un giro final tan inesperado como devastador. Lo que empezó como una búsqueda de respuestas se convierte en una pesadilla que nadie vio venir y revelará que nada es lo que parece y que a veces el peor de los enemigos está más cerca de lo que uno quisiera creer...",
+    "compras": [
+      {
+        "texto": "Amazon",
+        "url": "https://amzn.eu/d/06fVkwUh"
+      }
+    ],
+    "redes": [
+      {
+        "texto": "Facebook",
+        "url": "https://www.facebook.com/robertoaguiari.autor"
+      },
+      {
+        "texto": "Instagram",
+        "url": "https://www.instagram.com/roberto_aguiari/"
+      }
+    ],
+    "interrogatorio": [
+      "Roberto Aguiari, un autor de mirada profunda, afincado en Torremolinos y miembro del Colectivo Malagueño de Escritores y de la Asociación Colegial de Escritores de España. Mi curiosidad por la naturaleza humana, la psicología, la filosofía y los grandes interrogantes de la existencia constituye el motor de mi escritura.\n\nAunque transito por diferentes géneros literarios, todas mis obras comparten un mismo denominador: explorar aquello que se esconde detrás de las apariencias. Mi propósito no es únicamente contar historias, sino despertar emociones, provocar reflexiones y acompañar al lector en un viaje que, en ocasiones, termina conduciéndolo hacia sí mismo.\n\nDe ahí nace el lema que define mi identidad como escritor: «Una mirada profunda en la raíz de las emociones».",
+      "Tras la buena acogida de El Inquisidor — El origen del mal, novela en la que presenté al fiscal Moreno y al oficial Fuentes, muchos lectores me transmitieron su deseo de volver a encontrarse con estos personajes. Habían establecido un vínculo con ellos y querían seguir acompañándolos en nuevas investigaciones.\n\nPor otra parte, el fenómeno de las sectas, la manipulación psicológica y los mecanismos de control sobre el individuo son cuestiones que reaparecen constantemente en nuestra sociedad. A ello se suma la fascinación que despiertan esas grandes organizaciones que se mueven entre la realidad y el mito, entre el poder visible y el poder en la sombra.\n\nMe apetecía explorar ese territorio inquietante, donde la ficción dialoga con nuestra realidad cotidiana y donde la ambición de controlar a los demás plantea interrogantes sobre la libertad humana.\n\nAsí nació La conjura de las sombras.",
+      "Ninguna novela, película o autor ha inspirado directamente el argumento de esta obra. La idea surgió de manera espontánea, a partir de mis propias inquietudes y reflexiones.\n\nSin embargo, tengo grandes referentes literarios: Stephen King, Patricia Cornwell, Carlos Ruiz Zafón, Umberto Eco y Dan Brown.\n\nSon autores capaces de hacer magia con la pluma, cada uno desde su propio universo narrativo. Admiro tanto su capacidad para construir historias y atmósferas como el rigor, la documentación y la dedicación que hay detrás de sus obras.\n\nRepresentan una concepción de la escritura con la que me identifico plenamente: la del escritor como un profesional completo, comprometido con su oficio y consciente de la responsabilidad que supone entregar una historia al lector.",
+      "Mi literatura está construida por capas.\n\nExiste una primera capa, visible para todos, en la que se desarrolla la historia, la intriga, el misterio y la evolución de los personajes. Pero, por debajo de ella, se esconden otras capas de naturaleza psicológica, filosófica y existencial.\n\nEl lector puede disfrutar de la novela como una historia de suspense, pero también puede profundizar en ella, descubrir nuevos significados, cuestionar determinadas certezas y reflexionar sobre aspectos de su propia existencia.\n\nAspiro a que mis novelas no terminen cuando se cierra el libro. Que algo de ellas permanezca en el lector, que alguna pregunta siga resonando en su interior y que la historia pueda continuar viviendo en su pensamiento.\n\nNo pretendo únicamente entretener. Pretendo dejar una huella.",
+      "A quienes prefieren no mirar más allá de la superficie.\n\nA quienes no disfrutan cuestionando sus propias certezas, poniéndose en juego o reflexionando sobre los misterios de la existencia y las contradicciones de la naturaleza humana.\n\nLa conjura de las sombras invita al lector a adentrarse en territorios inquietantes, a enfrentarse a determinados aspectos de nuestra realidad cotidiana y a emprender un viaje entre las sombras.\n\nPero no solamente entre aquellas que nos rodean, sino también entre las que llevamos dentro.\n\nY no todo el mundo está dispuesto a encender una luz en su propia oscuridad."
+    ],
+    "muestra": {
+      "titulo": "Inicio de la novela",
+      "texto": "Descendió lentamente y, cuando finalmente tocó tierra, giró hacia los lados con curiosidad para explorar su recorrido. La presencia de conductos de ventilación y pozos, hábilmente conectados por intrincados túneles subterráneos, que permitían una rápida transición de uno a otro, estaba estrechamente relacionada con las rutas de llegada de las antiguas murallas a la ciudad. Se trataba de una auténtica y laberíntica red, meticulosamente construida en la época medieval.\n\nEl descenso a la oscuridad estaba caracterizado por un fuerte olor a moho y humedad que aumentaba a medida que se aproximaba al punto de encuentro. La misma humedad que impregnaba esos muros manchados, cubiertos de telarañas y trozos de piedra desprendidos, tenía el típico hedor a encierro, evocando siglos de historia enterrada bajo la tierra.\n\nAvanzaba con determinación, consciente de que cada paso lo acercaba un poco más a su destino. Las \"reuniones\" a las que se dirigía eran un asunto de máxima privacidad y discreción. En su interior, la importancia de la ocasión se hacía evidente, ya que estaba a punto de establecer un vínculo directo con uno de los altos cargos de la “Orden de la Nueva Era\", uno de los puestos más influyentes dentro de la organización."
+    },
+    "estado": "publicado",
+    "resumen": "Una serie de desapariciones y asesinatos enfrenta a un investigador con una amenaza que parece conocer demasiado bien su pasado.",
+    "orden": 5,
+    "cursivas": [
+      "La conjura de las sombras",
+      "El Inquisidor — El origen del mal"
+    ]
   }
 ]
