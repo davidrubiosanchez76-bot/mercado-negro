@@ -254,5 +254,55 @@
       "La conjura de las sombras",
       "El Inquisidor — El origen del mal"
     ]
+  },
+  {
+    "id": "sombras-del-este",
+    "titulo": "Sombras del Este. Una novela de la UCO",
+    "autor": "Pedro Bergua",
+    "anio": 2026,
+    "editorial": "Autopublicación (Amazon KDP)",
+    "genero": "Novela negra",
+    "subgeneros": [
+      "Thriller policial",
+      "Crimen organizado",
+      "Conspiración"
+    ],
+    "serie": "César Martín, 1",
+    "portada": "assets/sombras-del-este.jpg",
+    "foto": null,
+    "sinopsis": "Un contenedor abandonado en el puerto de Valencia oculta el rastro de una red internacional de trata de mujeres. El coronel César Martín, de la Unidad Central Operativa de la Guardia Civil, lleva meses investigando la operación Cárpatos cuando recibe la orden de abandonar el caso. Pero las pruebas empiezan a apuntar mucho más arriba de lo que nadie esperaba. Una investigación que atraviesa fronteras, intereses económicos y silencios institucionales, donde averiguar la verdad puede salir demasiado caro. Y donde cerrar los ojos también tiene un precio.",
+    "compras": [
+      {
+        "texto": "Amazon",
+        "url": "https://www.amazon.es/dp/B0HHG32Y1D"
+      }
+    ],
+    "redes": [
+      {
+        "texto": "Web del autor",
+        "url": "https://sites.google.com/view/pedro-bergua-autor/inicio"
+      },
+      {
+        "texto": "Instagram",
+        "url": "https://www.instagram.com/pedroberguaautor/"
+      }
+    ],
+    "interrogatorio": [
+      "Pedro Bergua, oscense y escritor independiente. Durante buena parte de mi vida he trabajado cara al público, primero detrás de la barra de un bar y después dirigiendo un hotel en el Pirineo. Ahora, recién jubilado, he cambiado de escenario. Lo de observar a la gente, escuchar sus historias e intentar entender por qué hacemos lo que hacemos no se me ha quitado. He publicado cinco novelas en Amazon, de géneros muy distintos, pero a todas les une mi debilidad por los personajes con algo que ocultar.",
+      "Me interesaba escribir sobre un delito que no desaparece cuando se detiene a un delincuente: la trata de mujeres. Hay víctimas, verdugos y una larga cadena de personas que se benefician o prefieren mirar hacia otro lado. Quería averiguar, a través de César Martín, qué ocurre cuando un investigador encuentra algo que a sus superiores no les conviene que encuentre.",
+      "Me atrae la novela negra que utiliza el crimen para contar algo más sobre la sociedad en la que se produce. En el cine disfruto de directores como Quentin Tarantino, Guy Ritchie y Joe Carnahan, especialmente por su capacidad para construir personajes y mantener la tensión. También me interesa mucho el detalle de las investigaciones policiales y la documentación que permite que una historia inventada resulte verosímil.",
+      "Una investigación policial que va mucho más allá del primer crimen. El lector acompaña a un coronel de la UCO que tiene que decidir si obedece órdenes o sigue buscando la verdad. Hay crimen organizado, corrupción, dilemas morales y personajes que pagan las consecuencias de decisiones que otros toman desde un despacho. Quería que, al cerrar el libro, el lector se preguntara qué parte de esa ficción podría estar ocurriendo de verdad.",
+      "A quien busque una historia de buenos y malos perfectamente identificados, con todo resuelto en la última página y la tranquilidad de que el sistema siempre funciona. Y a quien quiera leer tres páginas antes de dormir: sospecho que César Martín no se lo pondrá fácil."
+    ],
+    "muestra": {
+      "titulo": "Prólogo. El contenedor.",
+      "texto": "Puerto de Valencia. Martes, 03:17 horas.\n\nVasili Petrov creyó que estaban muertas cuando dejaron de arañar las paredes. La primera noche había oído golpes contra la chapa, torpes, separados por silencios tan largos que al principio pensó en ratas. Luego llegó un gemido y ya no pudo engañarse. La segunda noche los golpes perdieron fuerza. La tercera, de regreso en la dársena sur, apoyó una mano en el metal húmedo y no escuchó nada. El puerto seguía trabajando a medias en la oscuridad: el motor lejano de una grúa, la sirena de un remolcador, las luces anaranjadas entre los contenedores apilados. Vasili encendió un cigarrillo y protegió la llama en el hueco de la mano.\n\nTenía sesenta y dos años, una pequeña Virgen ortodoxa tatuada en el pecho y unas manos con las que podía romperle los dedos a un hombre sin levantarse de la silla. Había nacido en el delta del Danubio y crecido en Odesa, cuando Ucrania todavía era una provincia de otro país. Había visto cambiar las banderas sobre los mismos edificios; a los hombres de debajo, nunca. Leyó el número pintado en el lateral, MSKU-741923. En el negocio no decía mujeres, ni chicas, ni personas: decía mercancía, unidades, paquetes. Lo había repetido…",
+      "palabras": 206
+    },
+    "estado": "publicado",
+    "resumen": "Una investigación de la UCO sobre una red internacional de trata enfrenta al coronel César Martín a una decisión: obedecer órdenes o descubrir la verdad.",
+    "orden": 6,
+    "cursivas": [],
+    "pais": "España"
   }
 ]
