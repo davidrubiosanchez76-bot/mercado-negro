@@ -364,5 +364,78 @@
     "orden": 7,
     "cursivas": [],
     "pais": "España"
+  },
+  {
+    "id": "el-ojo-prestado",
+    "titulo": "El ojo prestado",
+    "autor": "Fabián de la Fuente",
+    "anio": 2026,
+    "editorial": "Autopublicación (Amazon KDP)",
+    "genero": "Misterio histórico",
+    "subgeneros": [
+      "Intriga criminal renacentista",
+      "Novela de enigmas"
+    ],
+    "serie": null,
+    "portada": "assets/el-ojo-prestado.jpg",
+    "foto": null,
+    "sinopsis": "Florencia, 1473. Reconstruida página por página como el cuaderno perdido de Leonardo da Vinci —con sus láminas y escritura en espejo—, la novela sigue al joven aprendiz del taller de Verrocchio tras la pista de un broche desaparecido, un crimen junto al Arno, un hilo carmesí y un cristal que le deja soñar el futuro.\n\nNota de autoría (web oficial): escrito por Fabián de la Fuente con el apoyo de IA.",
+    "compras": [
+      {
+        "texto": "Amazon España (Kindle)",
+        "url": "https://www.amazon.es/dp/B0GX34NXMV"
+      },
+      {
+        "texto": "Amazon España (Tapa blanda)",
+        "url": "https://www.amazon.es/dp/B0HTJ4Z5G9"
+      },
+      {
+        "texto": "Amazon EE. UU. / Internacional",
+        "url": "https://www.amazon.com/dp/B0GX34NXMV"
+      },
+      {
+        "texto": "Amazon México",
+        "url": "https://www.amazon.com.mx/dp/B0GX34NXMV"
+      }
+    ],
+    "redes": [
+      {
+        "texto": "Web del libro",
+        "url": "https://elojoprestado.com"
+      },
+      {
+        "texto": "Web del autor",
+        "url": "https://fabiandelafuente.com"
+      },
+      {
+        "texto": "Instagram",
+        "url": "https://www.instagram.com/fabiandelafuente/"
+      },
+      {
+        "texto": "TikTok",
+        "url": "https://www.tiktok.com/@fabiandelafuente2"
+      },
+      {
+        "texto": "YouTube",
+        "url": "https://www.youtube.com/@fabiandelafuente"
+      }
+    ],
+    "interrogatorio": [
+      "Soy Fabián de la Fuente, vivo en Vancouver y me dedico a inventar y emprender en tecnología y ciencia; muchas de mis ideas nacen soñando. Escribir «El ojo prestado» fue saldar una cuenta pendiente de 35 años con una historia que me rondaba desde los dieciséis.",
+      "Un cuaderno perdido de Leonardo da Vinci en la Florencia de 1473, un crimen junto al Arno y una pregunta que no me soltó nunca: ¿qué pasa cuando alguien capaz de observar el mundo con precisión quirúrgica mira a través de un cristal que le deja soñar el futuro?",
+      "El misterio histórico de atmósfera cerrada, la novela de enigmas donde un manuscrito o un archivo es la verdadera escena del crimen, y los propios cuadernos de Leonardo, llenos de escritura en espejo, pistas y obsesiones.",
+      "Una novela reconstruida página por página como un códice de Leonardo, con sus láminas, su escritura en espejo y un joven aprendiz de veintiún años en el taller de Verrocchio enfrentándose a una intriga donde cada detalle visual es una pista.",
+      "A quien busque persecuciones frenéticas sin pausa ni atmósfera, o una novela donde todo se explique masticado en el primer capítulo. «El ojo prestado» es para lectores que disfrutan mirar con lupa y armar el rompecabezas junto al investigador."
+    ],
+    "muestra": {
+      "titulo": "Inicio de la novela",
+      "texto": "1473 | Florencia\n\nLa caja estaba vacía.\n\nNeri la sostenía abierta con las dos manos, y las manos le temblaban.\n\n—Yo la entregué atada —dijo—. Se lo juro, maestro.\n\nDentro sólo quedaban los paños doblados. El broche de bronce, un león pequeño sobre una hoja rizada, había desaparecido.\n\nLeonardo tenía veintiún años, un pincel en la mano y la sensación de que alguien estaba a punto de pagar por algo que no había hecho.\n\nMiró el cordón rojo. Miró el nudo, todavía entero.\n\nY pensó: «¿Cómo se saca algo de una caja sin abrirla?».\n\n⁂\n\n1473 | Florencia, taller de Verrocchio\n\nEra la primavera de 1473, en Florencia. El taller de Andrea del Verrocchio abría a la calle: por la puerta entraban voces, el paso de las mulas y el olor húmedo del Arno. Por el Arno, el río que atravesaba la ciudad, pasaba el agua que otros desviaban hacia sus molinos.\n\nFlorencia estaba en la Toscana, en la península italiana: Italia todavía no era un país reunido bajo un solo gobierno. Las ciudades competían por el comercio, por los hombres capaces y por las obras que harían recordar sus nombres. Quien pagaba una pintura quería verla en su capilla. Quien pagaba una máquina esperaba que levantara una carga. Y quien pagaba un broche quería verlo prendido en la ropa.",
+      "palabras": 220
+    },
+    "estado": "publicado",
+    "resumen": "En la Florencia de 1473, el joven Leonardo da Vinci investiga un crimen y el misterio de un cristal que le permite soñar el futuro.",
+    "orden": 8,
+    "cursivas": [],
+    "pais": "México"
   }
 ]
