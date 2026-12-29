@@ -304,5 +304,65 @@
     "orden": 6,
     "cursivas": [],
     "pais": "España"
+  },
+  {
+    "id": "zayra",
+    "titulo": "ZAYRA: Todo lo que arrastra la tormenta",
+    "autor": "José Carlos García Escolar (JosEscolar)",
+    "anio": 2025,
+    "editorial": "Autopublicación independiente",
+    "genero": "Thriller psicológico",
+    "subgeneros": [
+      "Fábula filosófica",
+      "Ficción especulativa",
+      "Misterio sobrenatural",
+      "Suspense psicológico",
+      "Ficción existencial"
+    ],
+    "serie": null,
+    "portada": "assets/zayra.jpg",
+    "foto": null,
+    "sinopsis": "Una noche de tormenta, Saúl, un hombre atrapado en un matrimonio a la deriva y en una dependencia del alcohol que ya no consigue disimular, se refugia en un bar apartado. Allí conoce a Zayra, una mujer enigmática con la que entabla una conversación que terminará poniendo en duda todo aquello que creía comprender. Solo pretendía esperar a que dejara de llover.",
+    "compras": [
+      {
+        "texto": "Amazon",
+        "url": "https://www.amazon.es/Zayra-Todo-que-arrastra-tormenta-ebook/dp/B0F4QZ4WVC/"
+      }
+    ],
+    "redes": [
+      {
+        "texto": "Web de la novela",
+        "url": "https://www.josescolar.com/zayra"
+      },
+      {
+        "texto": "Web del autor",
+        "url": "https://www.josescolar.com"
+      },
+      {
+        "texto": "Instagram",
+        "url": "https://www.instagram.com/Josescolar/"
+      },
+      {
+        "texto": "LinkedIn",
+        "url": "https://www.linkedin.com/in/joseescolar/"
+      }
+    ],
+    "interrogatorio": [
+      "Soy José Carlos García Escolar, aunque literariamente me encontrarás como JosEscolar. Soy escritor independiente y me interesa especialmente contar historias que no se agoten cuando el lector llega a la última página.\n\nMe gusta explorar los conflictos humanos, las contradicciones, las preguntas incómodas y esas zonas grises en las que no siempre resulta fácil distinguir entre lo correcto y lo equivocado.",
+      "La idea de ZAYRA nació de una pregunta: ¿qué ocurriría si una conversación aparentemente casual terminara poniendo en duda todo aquello en lo que creemos?\n\nQuería construir una historia alrededor de un encuentro entre dos desconocidos, en un bar aislado durante una noche de tormenta, y utilizar esa situación cotidiana para explorar cuestiones mucho más profundas.\n\nSaúl llega allí después de años de desgaste personal, atrapado en un matrimonio roto, en su dependencia del alcohol y en una vida que parece haber perdido el rumbo.\n\nEntonces aparece Zayra.\n\nA través de su conversación, la novela se adentra en cuestiones como la existencia de Dios, el libre albedrío, la culpa, la responsabilidad individual y los límites de nuestra comprensión de la realidad.\n\nLa tormenta también tiene un significado simbólico: representa todo aquello que arrastramos interiormente y que, tarde o temprano, termina saliendo a la superficie.",
+      "Me interesan especialmente las historias que combinan misterio, reflexión psicológica y elementos que desdibujan los límites de la realidad.\n\nComo referencias audiovisuales de atmósfera y planteamiento, podría mencionar Twin Peaks y Black Mirror, aunque ZAYRA tiene una identidad narrativa propia.\n\nMe atraen las obras que confían en la inteligencia del lector y no necesitan explicarlo absolutamente todo.",
+      "ZAYRA es una novela que juega con las expectativas del lector.\n\nPrácticamente toda la historia transcurre en un único espacio y durante una sola noche. No depende de una sucesión constante de acontecimientos, sino de una conversación que va transformándose progresivamente en algo mucho más inquietante.\n\nSu principal particularidad es que combina el suspense psicológico con la reflexión filosófica y la ambigüedad sobrenatural.\n\nNo pretende ofrecer respuestas definitivas ni imponer una interpretación. Me interesa que cada lector pueda llegar a sus propias conclusiones y que algunas de las preguntas planteadas permanezcan con él después de terminar el libro.",
+      "Probablemente no sea la lectura más adecuada para quien busque un thriller convencional, con acción constante, investigaciones criminales o respuestas perfectamente cerradas.\n\nTampoco para quien prefiera historias que expliquen todos sus misterios y no dejen espacio a la interpretación.\n\nZAYRA está pensada para lectores que disfrutan de las conversaciones con trasfondo, los dilemas existenciales, los personajes imperfectos y las historias que invitan a detenerse y pensar."
+    ],
+    "muestra": {
+      "titulo": "Capítulo 1. Bajo el manto de la noche",
+      "texto": "La carretera se estiraba delante de él como una lengua negra, mojada, que no llevaba a ningún sitio en concreto. Apenas la alumbraban las farolas, que parpadeaban como si estuvieran a punto de rendirse, y el brillo rojo de su propia luz trasera, reflejado en los charcos como una señal que nadie seguía.\n\nLa Harley rugía bajo su cuerpo, vibrando con ese temblor que uno aprende a reconocer cuando lleva tiempo en la carretera. Se deslizaba sobre el asfalto como una fiera encadenada, con esa mezcla de fuerza y cansancio que tienen las cosas que podrían romperlo todo, pero no lo hacen.\n\nLa noche era fría. En la distancia, la tormenta llevaba rato descargando su manto de agua. Saúl conducía sin rumbo, con la mandíbula tensa, las manos firmes en el manillar, los pensamientos nublados. No redujo la velocidad. Al contrario. A medida que la lluvia cobraba fuerza, él aumentaba la presión en el acelerador, sintiendo la vibración de la máquina contra su cuerpo. No era solo la tormenta la que se desataba afuera. Algo dentro de él rugía con la misma intensidad.",
+      "palabras": 183
+    },
+    "estado": "publicado",
+    "resumen": "Una conversación durante una noche de tormenta transforma el encuentro de Saúl y Zayra en un inquietante suspense psicológico y existencial.",
+    "orden": 7,
+    "cursivas": [],
+    "pais": "España"
   }
 ]
